@@ -1,0 +1,13 @@
+[project]
+name = "foodagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "langchain[anthropic]>=1.2.10",
+    "langchain-ollama>=1.0.0",
+    "langgraph>=1.0.10",
+    "python-dotenv>=1.2.2",
+]
